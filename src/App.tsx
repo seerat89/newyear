@@ -28,7 +28,7 @@ import type { CountdownState } from './lib/countdown'
 import { getGreeting } from './lib/greetings'
 import { spanUnits, useT } from './lib/strings'
 import { formatSpan } from './lib/worldTime'
-import { getSeason } from './lib/season'
+import { getSeason, isChristmas } from './lib/season'
 import { CITIES } from './components/worldmap/places'
 
 /** How long before midnight the show is put in the page (hidden, delayed to the dot). */
@@ -118,7 +118,7 @@ function App() {
       <main className="hero" inert={scene !== 'countdown'}>
         {state.phase === 'counting' && (
           <>
-            {season === 'christmas' ? (
+            {isChristmas(now, tz) ? (
               <>
                 <h1 data-omid-keepout className="hero-title xmas-title" lang={xmas.lang} dir={xmas.dir}>
                   {xmas.text}

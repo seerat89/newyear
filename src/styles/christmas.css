@@ -1,8 +1,8 @@
 /*
- * Christmas mode (December 24 to 26, lib/season.ts; data-season on .app). The same
+ * Christmas mode (December 1 to 26, lib/season.ts; data-season on .app). The same
  * midnight world with warmer light: a plum-and-ember sky, warmer glow and window
  * light, a light fall of snow, Omid in a scarf, a cassette on the shore and a short
- * greeting, with the New Year countdown kept smaller beneath it.
+ * greeting on December 24 to 26, with the New Year countdown kept smaller beneath it.
  */
 .app[data-season="christmas"] {
   --theme-sky-plum: #3a2072;
@@ -27,7 +27,7 @@
   letter-spacing: 0.22em;
   text-transform: uppercase;
 }
-.app[data-season="christmas"] .countdown {
+.xmas-sub + .countdown {
   --num-scale: 0.5;
   --cols: 4;
   --col-gap: 5vw;

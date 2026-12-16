@@ -40,7 +40,7 @@ const CONTENT: Record<PageName, { title: string; body: ReactNode }> = {
         <p>
           The countdown runs to midnight at the start of the next 1 January, using your device's clock and the time zone of
           the city you choose, so it is only as accurate as that clock. It works full screen on phones, tablets and TVs,
-          and can be installed as an app that opens offline after one visit. From 24 to 26 December it dresses for
+          and can be installed as an app that opens offline after one visit. From 1 to 26 December it dresses for
           Christmas.
         </p>
         <h2>Music</h2>
@@ -49,7 +49,7 @@ const CONTENT: Record<PageName, { title: string; body: ReactNode }> = {
           Diego Nava, and DJMYRIDA, sourced from Mixkit and Pixabay.
         </p>
         <p>
-          Music is switched on by default, with a Christmas selection on 24 to 26 December and a special recording around
+          Music is switched on by default, with a Christmas selection from 1 to 26 December and a special recording around
           midnight, but browsers only allow sound after you tap or press a key, so nothing plays until then and Omid
           may ask for one. You can switch music off at any time with the music button.
         </p>

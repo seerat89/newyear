@@ -12,7 +12,7 @@ A live countdown to New Year for phones, desktops and large fullscreen displays,
 
 ![Christmas mode](docs/screenshots/christmas.png)
 
-*Christmas mode, shown from 24 to 26 December.*
+*Christmas mode, shown from 1 to 26 December, with the Christmas greeting from the 24th.*
 
 ## Features
 
@@ -21,7 +21,7 @@ A live countdown to New Year for phones, desktops and large fullscreen displays,
 - Midnight fireworks and celebration sequence, with a recorded countdown and greeting
 - Omid, an animated mascot you can tap and drag, and his cassette player
 - Background music with a mute control, and a Christmas playlist in Christmas mode
-- Christmas mode with snow, decorated trees and a scarf for Omid
+- Christmas mode from 1 to 26 December with snow, decorated trees and a scarf for Omid
 - Interface in 25 languages, including right-to-left layouts
 - Installable, works offline after the first visit, and respects reduced-motion settings
 
